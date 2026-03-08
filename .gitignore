@@ -1,0 +1,20 @@
+**/temp/
+**/Temp/
+
+# Ignora tudo dentro das pastas
+packages/**
+totvs/**
+
+# Permite versionar a estrutura (diretórios)
+!totvs/
+!totvs/smartview/
+
+# Permite os arquivos sentinela
+!.gitkeep
+
+# Gemini CLI
+GEMINI.md
+.geminiignore
+
+# AmazonQ CLI
+.amazonq/rules/memory-bank/project-memory.md
